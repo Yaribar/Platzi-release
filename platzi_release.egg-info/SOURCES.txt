@@ -1,0 +1,7 @@
+README.md
+setup.py
+platzi-release/__init__.py
+platzi_release.egg-info/PKG-INFO
+platzi_release.egg-info/SOURCES.txt
+platzi_release.egg-info/dependency_links.txt
+platzi_release.egg-info/top_level.txt
